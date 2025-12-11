@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Sugar Plum Fairy color palette - Light mode */
+        --background: 0.98 0.02 320;
+        --foreground: 0.25 0.03 320;
+        --card: 0.99 0.01 320;
+        --card-foreground: 0.25 0.03 320;
+        --popover: 0.99 0.01 320;
+        --popover-foreground: 0.25 0.03 320;
+        --primary: 0.65 0.18 330;
+        --primary-foreground: 0.99 0.01 320;
+        --secondary: 0.75 0.12 280;
+        --secondary-foreground: 0.25 0.03 320;
+        --muted: 0.95 0.02 320;
+        --muted-foreground: 0.55 0.03 320;
+        --accent: 0.85 0.15 300;
+        --accent-foreground: 0.25 0.03 320;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.90 0.03 320;
+        --input: 0.90 0.03 320;
+        --ring: 0.65 0.18 330;
+        
+        /* Custom fairy colors - Light soft pastel background */
+        --fairy-bg: 0.96 0.04 310;
+        --fairy-pink: 0.92 0.08 340;
+        --fairy-lavender: 0.88 0.10 290;
+        --fairy-purple: 0.75 0.15 280;
+        --fairy-text: 0.45 0.10 245;
+        --fairy-text-muted: 0.60 0.08 245;
+        --fairy-sparkle: 0.75 0.22 320;
+        --fairy-sparkle-alt: 0.70 0.20 280;
+        --fairy-love: 0.65 0.22 350;
+        
+        /* Ominous dark element colors - Enhanced contrast for light background */
+        --ominous-dark: 0.12 0.03 280;
+        --ominous-mid: 0.22 0.04 270;
+        --ominous-cloud: 0.18 0.03 275;
+        
+        --chart-1: 0.646 0.222 41.116;
+        --chart-2: 0.6 0.118 184.704;
+        --chart-3: 0.398 0.07 227.392;
+        --chart-4: 0.828 0.189 84.429;
+        --chart-5: 0.769 0.188 70.08;
+        --sidebar: 0.985 0 0;
+        --sidebar-foreground: 0.145 0 0;
+        --sidebar-primary: 0.205 0 0;
+        --sidebar-primary-foreground: 0.985 0 0;
+        --sidebar-accent: 0.97 0 0;
+        --sidebar-accent-foreground: 0.205 0 0;
+        --sidebar-border: 0.922 0 0;
+        --sidebar-ring: 0.708 0 0;
+    }
+
+    .dark {
+        --background: 0.20 0.05 280;
+        --foreground: 0.95 0.02 320;
+        --card: 0.25 0.05 280;
+        --card-foreground: 0.95 0.02 320;
+        --popover: 0.25 0.05 280;
+        --popover-foreground: 0.95 0.02 320;
+        --primary: 0.75 0.18 320;
+        --primary-foreground: 0.20 0.05 280;
+        --secondary: 0.35 0.08 280;
+        --secondary-foreground: 0.95 0.02 320;
+        --muted: 0.30 0.05 280;
+        --muted-foreground: 0.65 0.05 320;
+        --accent: 0.45 0.12 300;
+        --accent-foreground: 0.95 0.02 320;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.205 0 0;
+        --border: 0.35 0.05 280;
+        --input: 0.35 0.05 280;
+        --ring: 0.75 0.18 320;
+        
+        /* Custom fairy colors - dark mode */
+        --fairy-bg: 0.22 0.08 300;
+        --fairy-pink: 0.35 0.12 340;
+        --fairy-lavender: 0.30 0.15 290;
+        --fairy-purple: 0.25 0.18 280;
+        --fairy-text: 0.80 0.08 245;
+        --fairy-text-muted: 0.65 0.06 245;
+        --fairy-sparkle: 0.75 0.20 320;
+        --fairy-sparkle-alt: 0.70 0.18 280;
+        --fairy-love: 0.70 0.22 350;
+        
+        /* Ominous dark element colors - dark mode */
+        --ominous-dark: 0.08 0.02 280;
+        --ominous-mid: 0.14 0.03 270;
+        --ominous-cloud: 0.10 0.02 275;
+        
+        --chart-1: 0.488 0.243 264.376;
+        --chart-2: 0.696 0.17 162.48;
+        --chart-3: 0.769 0.188 70.08;
+        --chart-4: 0.627 0.265 303.9;
+        --chart-5: 0.645 0.246 16.439;
+        --sidebar: 0.205 0 0;
+        --sidebar-foreground: 0.985 0 0;
+        --sidebar-primary: 0.488 0.243 264.376;
+        --sidebar-primary-foreground: 0.985 0 0;
+        --sidebar-accent: 0.269 0 0;
+        --sidebar-accent-foreground: 0.985 0 0;
+        --sidebar-border: 1 0 0 / 10%;
+        --sidebar-ring: 0.439 0 0;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+@layer utilities {
+    /* Custom shadows and effects */
+    .drop-shadow-fairy {
+        filter: drop-shadow(0 10px 30px oklch(0.65 0.18 330 / 0.4));
+    }
+
+    .drop-shadow-glow {
+        filter: drop-shadow(0 4px 20px oklch(0.75 0.22 320 / 0.5));
+    }
+}
+
+/* Import graceful fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap');
+
+.font-fairy {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}

@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main application component that wraps the app with ThemeProvider and QueryClientProvider, rendering the HomePage component.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hook that fetches the greeting message from the backend using the actor.",
+  "frontend/src/pages/HomePage.tsx": "Main page component displaying the Sugar Plum Fairy themed greeting with a light soft pastel background, dark ominous gradient element at the top with enhanced opacity for better contrast, fairy illustration, and static magical effects.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring a Sugar Plum Fairy theme with soft bluebell text colors (hue 245) for headings, paragraphs, and greeting messages, maintaining good contrast against the light pastel background.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom fairy-themed colors including the new fairy-bg token for the light pastel background, ominous dark element colors, and elegant font families."
+}
